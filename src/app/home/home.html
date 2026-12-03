@@ -1,7 +1,7 @@
 <section class="hero">
   @if (!autenticato) {
     <!-- SFONDO / TESTO -->
-    <div class="hero-content">
+    <div class="hero-content max-width: 500px;">
       <h1>
         Trova il campo.<br />
         Prenota. Gioca.<br />
@@ -9,10 +9,10 @@
       </h1>
     </div>
 
-    <div class="auth-backdrop"></div>
+    <div class="auth-backdrop mt-0 w-100 h-100"></div>
 
-    <div class="auth-page">
-      <div class="auth-container">
+    <div class="auth-backdrop d-flex justify-content-center align-items-center">
+      <div class="d-flex justify-content-center align-items-center">
         @if (schermataAuth === 'login') {
           <app-login (loginSuccess)="loginCompletato()" (registrazione)="apriRegistrazione()">
           </app-login>

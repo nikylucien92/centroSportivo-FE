@@ -1,125 +1,157 @@
 <section class="featured-section">
+  <!-- TITOLO -->
+  <div class="featured-title w-100 p-2">
+    <h2 class="text-white fw-semibold mb-2">Entra nella mischia</h2>
 
-  <div class="featured-title">
-     <h2>Entra nella mischia</h2>
-  <h1>Vedi a chi manca una persona ! </h1>
+    <h1 class="text-white fw-semibold mb-0">Vedi a chi manca una persona !</h1>
+  </div>
 
-     </div>
-
-  <div class="carousel-slide " id="carouselCampi" data-bs-interval="false">
-      
-    <div class="cards-wrapper " #cardsWrapper>
-   
+  <!-- CAROUSEL -->
+  <div class="carousel-slide position-relative" id="carouselCampi" data-bs-interval="false">
+    <!-- CONTENITORE CARD -->
+    <div class="cards-wrapper d-flex overflow-x-auto gap-5 p-2 m-2" #cardsWrapper>
+      <!-- CARD CALCIO -->
       <div class="field-card">
-        <div class="card-image">
-          <img src="/img/Torneo_regionale_11.jpg" alt="Campo da calcio" loading="lazy" />
+        <div class="card-image position-relative overflow-hidden">
+          <img
+            src="/img/Torneo_regionale_11.jpg"
+            alt="Campo da calcio"
+            loading="lazy"
+            class="w-100 h-100 d-block object-fit-cover"
+          />
 
-          <span class="sport-badge"> CALCIO </span>
+          <span class="sport-badge position-absolute text-white"> CALCIO </span>
         </div>
 
-        <div class="card-content">
-          <h3>Calcio 11</h3>
-          <div class="rating">
-            <span class="star">★</span>
+        <div class="card-content p-3">
+          <h3 class="text-white">Calcio 11</h3>
 
-            <strong>4.8</strong>
+          <div class="rating d-flex align-items-center gap-2">
+            <span class="star">★</span>
+            <strong class="text-white">4.8</strong>
           </div>
 
           <div class="price">10€ / ora</div>
         </div>
       </div>
 
+      <!-- CARD PADEL -->
+      <div class="field-card overflow-hidden">
+        <div class="card-image position-relative overflow-hidden">
+          <img
+            src="/img/torneo_Padel_11.jpg"
+            alt="Campo da padel"
+            loading="lazy"
+            class="w-100 h-100 d-block object-fit-cover"
+          />
 
-      <div class="field-card">
-        <div class="card-image">
-          <img src="/img/torneo_Padel_11.jpg" alt="Campo da padel" loading="lazy"/>
-
-          <span class="sport-badge"> PADEL </span>
+          <span class="sport-badge position-absolute text-white mt-2"> PADEL </span>
         </div>
 
-        <div class="card-content">
-          <h3>Padel Village</h3>
+        <div class="card-content p-3">
+          <h3 class="text-white">Padel Village</h3>
 
-          <div class="rating">
+          <div class="rating d-flex align-items-center gap-2">
             <span class="star">★</span>
-
-            <strong>4.6</strong>
-
+            <strong class="text-white">4.6</strong>
           </div>
 
           <div class="price">12€ / ora</div>
         </div>
       </div>
 
+      <!-- CARD TENNIS -->
+      <div class="field-card overflow-hidden">
+        <div class="card-image position-relative overflow-hidden">
+          <img
+            src="/img/tennis.jpg"
+            alt="Campo da tennis"
+            loading="lazy"
+            class="w-100 h-100 d-block object-fit-cover"
+          />
 
-      <div class="field-card">
-        <div class="card-image">
-          <img src="/img/tennis.jpg" alt="Campo da tennis" loading="lazy" />
-
-          <span class="sport-badge"> TENNIS </span>
+          <span class="sport-badge position-absolute text-white"> TENNIS </span>
         </div>
 
-        <div class="card-content">
-          <h3>Campo Tennis</h3>
-          <div class="rating">
+        <div class="card-content p-3">
+          <h3 class="text-white">Campo Tennis</h3>
+
+          <div class="rating d-flex align-items-center gap-2">
             <span class="star">★</span>
-
-            <strong>4.7</strong>
-
+            <strong class="text-white">4.7</strong>
           </div>
 
           <div class="price">15€ / ora</div>
         </div>
       </div>
 
- 
-      <div class="field-card">
-        <div class="card-image">
-          <img src="/img/basket2.jpeg" alt="Campo da basket" loading="lazy" />
+      <!-- CARD BASKET -->
+      <div class="field-card overflow-hidden">
+        <div class="card-image position-relative overflow-hidden">
+          <img
+            src="/img/basket2.jpeg"
+            alt="Campo da basket"
+            loading="lazy"
+            class="w-100 h-100 d-block object-fit-cover"
+          />
 
-          <span class="sport-badge"> BASKET </span>
+          <span class="sport-badge position-absolute text-white"> BASKET </span>
         </div>
 
-        <div class="card-content">
-          <h3>Basket Arena</h3>
+        <div class="card-content p-3">
+          <h3 class="text-white">Basket Arena</h3>
 
-          <div class="rating">
+          <div class="rating d-flex align-items-center gap-2">
             <span class="star">★</span>
-
-            <strong>4.5</strong>
-
+            <strong class="text-white">4.5</strong>
           </div>
 
           <div class="price">7€ / ora</div>
         </div>
       </div>
 
-   
-      <div class="field-card">
-        <div class="card-image">
-          <img src="/img/campo3.jpeg" alt="Campo da futsal" loading="lazy" />
+      <!-- CARD FUTSAL -->
+      <div class="field-card overflow-hidden">
+        <div class="card-image position-relative overflow-hidden">
+          <img
+            src="/img/campo3.jpeg"
+            alt="Campo da futsal"
+            loading="lazy"
+            class="w-100 h-100 d-block object-fit-cover"
+          />
 
-          <span class="sport-badge"> FUTSAL </span>
+          <span class="sport-badge position-absolute text-white fw-semibold rounded"> FUTSAL </span>
         </div>
 
-        <div class="card-content">
-          <h3>Futsal Arena</h3>
+        <div class="card-content p-3">
+          <h3 class="text-white fw-semibold">Futsal Arena</h3>
 
-          <div class="rating">
+          <div class="rating d-flex align-items-center gap-2">
             <span class="star">★</span>
+          </div>
 
-         </div>
-
-          <div class="price">5€ / ora</div>
+          <div class="price fw-semibold">5€ / ora</div>
         </div>
       </div>
     </div>
-      <button type="button" class="carousel-next" aria-label="Scorri i campi avanti" (click)="scrollCards('avanti')">
-          ⇨
-        </button>
-        <button type="button" class="carousel-prev" aria-label="Scorri i campi indietro" (click)="scrollCards('indietro')">
-        ⇦
-        </button>
-    
+
+    <!-- PULSANTI CAROUSEL -->
+    <button
+      type="button"
+      class="carousel-next d-flex align-items-center justify-content-center"
+      aria-label="Scorri i campi avanti"
+      (click)="scrollCards('avanti')"
+    >
+      ⇨
+    </button>
+
+    <button
+      type="button"
+      class="carousel-prev d-flex align-items-center justify-content-center"
+      aria-label="Scorri i campi indietro"
+      (click)="scrollCards('indietro')"
+    >
+      ⇦
+    </button>
   </div>
 </section>

@@ -22,20 +22,9 @@
   width: 100%;
   height: 100%;
   background: rgba(0, 0, 0, 0.60);
-  z-index: 10;
+
 }
 
-.auth-page {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 20;
-}
 
 .hero-content {
   max-width: 500px;
